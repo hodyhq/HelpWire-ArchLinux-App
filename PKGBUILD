@@ -8,7 +8,7 @@
 # locates its vendored Qt5 / OpenSSL 1.1 from /opt regardless of where it lives.
 
 pkgname=helpwire-operator
-pkgver=2.2.30.86
+pkgver=2.2.30.87
 pkgrel=1
 pkgdesc="HelpWire Operator - remote control / remote support desktop client (portable repackage)"
 arch=('x86_64')
@@ -20,7 +20,7 @@ depends=('hicolor-icon-theme' 'xdg-utils' 'libxcb' 'fontconfig')
 options=('!strip')  # vendored libs are already stripped; avoid touching them
 source=("${pkgname}-${pkgver}.tar.gz::https://get.helpwire.app/downloads/operator/linux/helpwire-quick.tar.gz"
         "${pkgname}.desktop")
-sha256sums=('76a76ccb214b3f7a3c249de87fe77e1afad59ebd550f873d6823b64669b06673'
+sha256sums=('2aff1557e15737645de4d236d6565bfdf32a341cbde768f2484065767777e9bc'
             'SKIP')
 
 package() {

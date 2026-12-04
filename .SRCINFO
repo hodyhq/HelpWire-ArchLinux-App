@@ -1,6 +1,6 @@
 pkgbase = helpwire-operator
 	pkgdesc = HelpWire Operator - remote control / remote support desktop client (portable repackage)
-	pkgver = 2.2.30.86
+	pkgver = 2.2.30.87
 	pkgrel = 1
 	url = https://www.helpwire.app/
 	arch = x86_64
@@ -10,9 +10,9 @@ pkgbase = helpwire-operator
 	depends = libxcb
 	depends = fontconfig
 	options = !strip
-	source = helpwire-operator-2.2.30.86.tar.gz::https://get.helpwire.app/downloads/operator/linux/helpwire-quick.tar.gz
+	source = helpwire-operator-2.2.30.87.tar.gz::https://get.helpwire.app/downloads/operator/linux/helpwire-quick.tar.gz
 	source = helpwire-operator.desktop
-	sha256sums = 76a76ccb214b3f7a3c249de87fe77e1afad59ebd550f873d6823b64669b06673
+	sha256sums = 2aff1557e15737645de4d236d6565bfdf32a341cbde768f2484065767777e9bc
 	sha256sums = SKIP
 
 pkgname = helpwire-operator
